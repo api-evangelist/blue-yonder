@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Transforming supply chains through an end-to-end platform for planning, execution, commerce and returns.
+Blue Yonder provides a comprehensive, AI‑driven supply chain platform that enables end‑to‑end planning, execution, commerce and returns management. Its solutions integrate demand forecasting, inventory optimization, transportation management, order fulfillment and warehouse operations across retail and manufacturing sectors, helping enterprises improve efficiency, reduce costs and accelerate digital transformation.
 
 **Areas:** Supply Chain · Forecasting · Retail · Logistics · API Management
 
@@ -92,11 +92,20 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Blue Yonder Agentic Access](https://apis.io/agentic-access/blue-yonder/blue-yonder-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (10)
 
 The data models the API reads and writes.
 
 - [Blue Yonder Inventory Position](https://apis.io/schemas/blue-yonder/blue-yonder-inventory/)
+- [InventoryList](https://apis.io/schemas/blue-yonder/blue-yonder-inventory-list/)
+- [ItemInventory](https://apis.io/schemas/blue-yonder/blue-yonder-item-inventory/)
+- [Order](https://apis.io/schemas/blue-yonder/blue-yonder-order/)
+- [OrderList](https://apis.io/schemas/blue-yonder/blue-yonder-order-list/)
+- [OrderRequest](https://apis.io/schemas/blue-yonder/blue-yonder-order-request/)
+- [Receipt](https://apis.io/schemas/blue-yonder/blue-yonder-receipt/)
+- [ReceiptList](https://apis.io/schemas/blue-yonder/blue-yonder-receipt-list/)
+- [ReceiptRequest](https://apis.io/schemas/blue-yonder/blue-yonder-receipt-request/)
+- [TaskList](https://apis.io/schemas/blue-yonder/blue-yonder-task-list/)
 
 #### JSON-LD (1)
 
@@ -114,11 +123,12 @@ Postman and Open Collection request collections.
 - [Blue Yonder Warehouse Management Inventory Tasks API](https://apis.io/collections/blue-yonder/open-blue-yonder-tasks-api/)
 - [Blue Yonder Warehouse Management API](https://apis.io/collections/blue-yonder/open-blue-yonder-warehouse-management/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Blue Yonder — jsonschema rules](https://apis.io/rules/blue-yonder/blue-yonder-jsonschema-spectral-rules/)
+- [Blue Yonder API Rules](https://apis.io/rules/blue-yonder/blue-yonder-rules/)
 
 #### Security (2)
 
@@ -159,11 +169,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://blueyonder.com/solutions/blue-yonder-platform)
 - [Getting started](https://info.blueyonder.com/blue-yonder-platform/what-is-blue-yonder-connect-api-expansion-pack)
 - [Blog](https://blueyonder.com/blog)
+- [Security](https://blueyonder.com/security)
+- [Terms of service](https://blueyonder.com/terms-of-use)
+- [Privacy policy](https://blueyonder.com/privacy-policy)
 - [GitHub](https://github.com/blue-yonder)
 
 ## API Evangelist rating
 
-**Kin Score 31.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 31.8** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -174,7 +187,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 45.2 |
 | Access clarity | 5.3 |
 
-**Agent readiness 20.8** — agent-aware
+**Agent readiness 21.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -197,6 +210,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 26.5** — Horizontal (data, software, accessibility, platform)
 
